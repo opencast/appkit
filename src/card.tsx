@@ -30,7 +30,7 @@ export const Card: React.FC<Props> = ({ kind, iconPos = "left", children, ...res
             backgroundColor: config.colors.danger0,
             border: `1.5px solid ${config.colors.danger0}`,
             color: config.colors.danger0BwInverted,
-          }) as Record<string, string>,
+          }),
           "info": () => ({
             backgroundColor: config.colors.neutral10,
           }),

@@ -36,6 +36,8 @@ export function match<T extends string | number, Arms extends T, Out>(
 }
 
 // Some tests for `match`
+// The casts are intentional: they widen literal types to test type inference.
+/* eslint-disable @typescript-eslint/no-unnecessary-type-assertion */
 const _dummy0 = () => {
   type Animal = "cat" | "dog" | "fox";
   type SmallNumber = 1 | 2 | 3;
@@ -61,6 +63,7 @@ const _dummy0 = () => {
   // @ts-expect-error: is nullable
   const _v: string = match(1 as number, { 1: () => "a", 2: () => "b" });
 };
+/* eslint-enable @typescript-eslint/no-unnecessary-type-assertion */
 
 /**
 * Similar to `match` for when you need to narrow a type depending on a tag.
@@ -117,7 +120,7 @@ const _dummy1 = () => {
   matchTag(obj, "blub", { foo: o => o.age, bar: o => o.name.length });
 
   type Stringy = { kind: string, name: string };
-  const s = { kind: "foo", name: "Peter" } as Stringy;
+  const s: Stringy = { kind: "foo", name: "Peter" };
   // @ts-expect-error: incomplete arms for string tag
   matchTag(s, "kind", { foo: () => true });
 };
