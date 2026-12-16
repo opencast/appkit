@@ -41,7 +41,7 @@ export type SingleKeyContainerProps = React.PropsWithChildren<{
  * - escape: "Esc"
  * - period and comma: "." and ","
  * - shift: Text ("Shift") followed by `<LuArrowBigUp />`
- * - tab: Text ("Tab") followed by `icons/tab-key.svg` (in appkit)
+ * - tab: Text ("Tab") followed by `<TabKeyIcon />` (exported by appkit)
  */
 export const SingleKeyContainer: React.FC<SingleKeyContainerProps> = ({ className, children }) => {
   const config = useAppkitConfig();

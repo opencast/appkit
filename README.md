@@ -18,7 +18,7 @@ that's the whole point: to get a pre-defined design.
 
 ## Icons: [Lucide](https://lucide.dev/)
 
-While this library does not ship any icons itself, apps in the Opencast context should use the same icons to ensure consistency.
+Apps in the Opencast context should use the same icons to ensure consistency.
 Therefore, **use [Lucide icons](https://lucide.dev/)!**
 There are only two exceptions: use `search` and `translate` from [Hero icons v1 (outline version)](https://v1.heroicons.com/) instead of the alternatives from Lucide.
 Hint: it's convenient to use [`react-icons`](https://react-icons.github.io/react-icons/) to import all needed icons into your codebase.
@@ -26,6 +26,10 @@ Hint: it's convenient to use [`react-icons`](https://react-icons.github.io/react
 Should your app require an icon that's not available in Lucide, you can create a new one (or check Hero).
 This should follow [Lucide's Design Principles](https://lucide.dev/guide/design/icon-design-guide).
 Unless the icon is very particular (i.e. unlikely to be useful in any other application), it should be [contributed back to Lucide](https://github.com/lucide-icons/lucide/blob/main/CONTRIBUTING.md).
+
+Icons that are specific to the Opencast ecosystem (or not accepted by Lucide) but useful in multiple apps live in this library.
+They are exported as React components (based on `react-icons`, so they behave like all `Lu*` icons): `SeriesIcon`, `PlaylistIcon`, `KeyboardWideIcon` and `TabKeyIcon`.
+The same icons are also available as SVG files in `dist/icons/`.
 
 
 ## Colors
