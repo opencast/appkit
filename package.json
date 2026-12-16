@@ -13,7 +13,7 @@
     "src"
   ],
   "scripts": {
-    "build": "tsc; cp src/colors.css dist; cp -r src/icons dist",
+    "build": "tsc; cp src/colors.css dist; cp src/icons/*.svg dist/icons",
     "lint": "eslint .",
     "prepare": "npm run build"
   },

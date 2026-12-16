@@ -13,6 +13,7 @@ export * from "./spinner";
 export * from "./util";
 export * from "./modal";
 export * from "./hotkeys";
+export * from "./icons";
 
 
 /**
